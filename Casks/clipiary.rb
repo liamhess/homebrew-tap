@@ -1,12 +1,13 @@
 cask "clipiary" do
-  version "1.11.0"
-  sha256 "f5a0c99dffaceec0ac2ee189a9a0cdfc8ffbcd0bc10c64b38eed451319b3a9c2"
+  version "2.0.0"
+  sha256 "fce64d0638521606259de12ca7637b980a0e9c121f5631b411d3a70ffa324777"
 
-  url "https://github.com/liamhess/clipiary/releases/download/v1.11.0/Clipiary-1.11.0.zip"
+  url "https://github.com/liamhess/clipiary/releases/download/v#{version}/Clipiary-#{version}-macos-arm64.zip"
   name "Clipiary"
   desc "macOS clipboard manager with an opt-in global copy-on-select mode"
   homepage "https://github.com/liamhess/clipiary"
 
+  depends_on arch: :arm64
   depends_on macos: ">= :sonoma"
 
   app "Clipiary.app"
