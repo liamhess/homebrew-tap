@@ -1,6 +1,6 @@
 cask "clipiary" do
-  version "2.0.0"
-  sha256 "fce64d0638521606259de12ca7637b980a0e9c121f5631b411d3a70ffa324777"
+  version "2.1.0"
+  sha256 "7fe3068d36cba1161dde4b309ae10ca265d5e0b8d59ecdb216129e350d553b76"
 
   url "https://github.com/liamhess/clipiary/releases/download/v#{version}/Clipiary-#{version}-macos-arm64.zip"
   name "Clipiary"
